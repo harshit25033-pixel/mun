@@ -3,14 +3,14 @@
    Design System inspired by CT University Integrated Programs:
    - Fonts: Outfit (headings/numbers) + Poppins (body copy)
    - Primary Navy:  #081d3d / #182e86 / #1a549f
-   - Gold Gradient: #ffc001 -> #d97706
+   - Blue Gradient: #2563eb -> #1a549f
    - Surfaces:      #ffffff / #f5f5f5 / #e2e8f0 borders
    ========================================================= */
 
 :root {
   --csp-primary: #1a549f;
-  --csp-secondary: #ffc001;
-  --csp-secondary-dark: #d97706;
+  --csp-secondary: #2563eb;
+  --csp-secondary-dark: #1a549f;
   --csp-dark: #182e86;
   --csp-navy: #081d3d;
   --csp-light: #f5f5f5;
@@ -109,7 +109,7 @@ a {
 
 .csp-heading {
   font-family: "Outfit", sans-serif;
-  background: linear-gradient(180deg, #ffc001, #ffc820);
+  background: linear-gradient(180deg, #2563eb, #1a549f);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -204,7 +204,7 @@ a {
    Gold Gradient Stats Strip (CTU Pattern)
    ========================================================= */
 .csp-stats-strip {
-  background: linear-gradient(135deg, #ffd001 0%, #e7b10e 50%, #ca8a04 100%);
+  background: linear-gradient(135deg, #2563eb 0%, #1a549f 50%, #081d3d 100%);
   padding: 40px 0;
 }
 
@@ -267,7 +267,7 @@ a {
   height: 152px;
   margin-bottom: 20px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 192, 1, 0.16) 0%, rgba(241, 245, 249, 0.7) 72%, transparent 100%);
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.16) 0%, rgba(241, 245, 249, 0.7) 72%, transparent 100%);
   box-shadow: 0 12px 30px rgba(8, 29, 61, 0.1);
 }
 
@@ -401,7 +401,7 @@ a {
   width: 32px;
   height: 3px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #ffc001, #d97706);
+  background: linear-gradient(90deg, #2563eb, #1a549f);
   margin-bottom: 10px;
 }
 
@@ -438,8 +438,8 @@ a {
 }
 
 .csp-noa-card.featured {
-  background: #fffdf5;
-  box-shadow: 0 4px 16px rgba(217, 119, 6, 0.06);
+  background: #f0f7ff;
+  box-shadow: 0 4px 16px rgba(26, 84, 159, 0.08);
 }
 
 .highlight-badge {
@@ -457,7 +457,7 @@ a {
 }
 
 .highlight-badge.badge-gold {
-  background-color: rgba(217, 119, 6, 0.14);
+  background-color: rgba(26, 84, 159, 0.12);
   color: var(--csp-secondary-dark);
 }
 
@@ -603,7 +603,7 @@ a {
   width: 6px;
   height: 34px;
   border-radius: 999px;
-  background: linear-gradient(180deg, #ffc001, #d97706);
+  background: linear-gradient(180deg, #2563eb, #1a549f);
   flex-shrink: 0;
   margin-top: 2px;
 }
@@ -628,7 +628,7 @@ a {
 .edition-rule {
   width: 100%;
   height: 1.5px;
-  background: linear-gradient(90deg, #d97706, rgba(217, 119, 6, 0.15));
+  background: linear-gradient(90deg, #1a549f, rgba(26, 84, 159, 0.15));
   margin: 12px 0 14px;
 }
 
@@ -703,6 +703,7 @@ a {
   font-size: 0.91rem;
   color: var(--csp-text-muted);
   line-height: 1.62;
+  text-align: justify;
 }
 
 /* =========================================================
@@ -791,15 +792,102 @@ a {
   gap: 22px;
 }
 
+.committee-group+.committee-group {
+  margin-top: 48px;
+}
+
+.committee-group-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.committee-group-header .edition-pill-bar {
+  height: 28px;
+  margin-top: 0;
+}
+
+.committee-group-header h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--csp-navy);
+  letter-spacing: 0.03em;
+  margin: 0;
+}
+
+.committee-card-special {
+  background-color: #f0f7ff;
+  border-color: rgba(26, 84, 159, 0.35);
+}
+
+.committee-level-gold {
+  background-color: rgba(26, 84, 159, 0.12);
+  color: var(--csp-secondary-dark);
+}
+
 .committee-card {
-  background-color: var(--csp-white);
+  position: relative;
+  min-height: 250px;
+  background-color: var(--csp-navy);
   border: 1.5px solid var(--csp-border);
   border-radius: var(--csp-radius-md);
-  padding: 24px;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
+  box-shadow: 0 10px 26px rgba(8, 29, 61, 0.08);
   display: flex;
   flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
   transition: var(--csp-transition);
+}
+
+.committee-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+      rgba(8, 29, 61, 0.06) 0%,
+      rgba(8, 29, 61, 0.35) 45%,
+      rgba(8, 29, 61, 0.92) 100%);
+  z-index: 1;
+  pointer-events: none;
+  transition: background 0.3s ease;
+}
+
+.committee-card:hover::after {
+  background: linear-gradient(180deg,
+      rgba(8, 29, 61, 0.12) 0%,
+      rgba(8, 29, 61, 0.45) 42%,
+      rgba(8, 29, 61, 0.96) 100%);
+}
+
+.committee-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #f8fafc;
+}
+
+.committee-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.committee-card:hover .committee-media img {
+  transform: scale(1.06);
+}
+
+.committee-body {
+  position: relative;
+  z-index: 2;
+  padding: 22px 22px 20px;
+  display: flex;
+  flex-direction: column;
 }
 
 .committee-card:hover {
@@ -808,57 +896,19 @@ a {
   border-color: var(--csp-secondary);
 }
 
-.committee-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 14px;
-}
-
-.committee-code {
-  display: inline-block;
-  background: linear-gradient(135deg, #ffc001, #d97706);
-  color: #ffffff;
-  font-family: "Outfit", sans-serif;
-  font-weight: 800;
-  font-size: 0.82rem;
-  letter-spacing: 0.06em;
-  padding: 4px 13px;
-  border-radius: 999px;
-}
-
-.committee-level {
-  font-size: 0.76rem;
-  font-weight: 600;
-  color: var(--csp-primary);
-  background-color: rgba(26, 84, 159, 0.08);
-  padding: 4px 10px;
-  border-radius: 999px;
-}
-
 .committee-card h3 {
   font-family: "Outfit", sans-serif;
-  font-size: 1.12rem;
+  font-size: 1.24rem;
   font-weight: 700;
-  color: var(--csp-navy);
-  margin-bottom: 10px;
-}
-
-.committee-divider {
-  width: 36px;
-  height: 3px;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #ffc001, #d97706);
-  margin-bottom: 12px;
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
 .committee-agenda {
-  font-size: 0.9rem;
-  color: var(--csp-text-muted);
-  line-height: 1.62;
-  flex: 1;
-  margin-bottom: 16px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.55;
+  margin: 10px 0 0 0;
 }
 
 .committee-meta {
@@ -894,9 +944,9 @@ a {
   position: absolute;
   inset: 0;
   background: linear-gradient(135deg,
-      rgba(217, 119, 6, 0.9) 0%,
-      rgba(210, 157, 43, 0.88) 45%,
-      rgba(180, 130, 20, 0.94) 100%);
+      rgba(8, 29, 61, 0.9) 0%,
+      rgba(26, 84, 159, 0.88) 45%,
+      rgba(37, 99, 235, 0.92) 100%);
   z-index: 1;
 }
 

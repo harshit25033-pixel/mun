@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4f8fe" />
+      <stop offset="100%" stop-color="#e5f0fc" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffc001" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="spotBeam" x1="320" y1="0" x2="320" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffc001" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ffc001" stop-opacity="0.02" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Light-Sky Background -->
+  <rect width="640" height="400" fill="url(#bgSky)" />
+
+  <!-- Subtle Stage Arch & Spotlight Beam -->
+  <path d="M120 340C120 190 210 95 320 95C430 95 520 190 520 340" stroke="#cbdcf2" stroke-width="2" stroke-dasharray="6 6" />
+  <polygon points="265,24 375,24 475,335 165,335" fill="url(#spotBeam)" />
+
+  <!-- Stage Floor -->
+  <ellipse cx="320" cy="336" rx="200" ry="18" fill="#081d3d" opacity="0.1" />
+  <ellipse cx="320" cy="332" rx="165" ry="13" fill="#1a549f" />
+  <ellipse cx="320" cy="330" rx="145" ry="9" fill="#081d3d" />
+
+  <!-- Judge Scorecards (Left & Right) -->
+  <g transform="translate(115 165) rotate(-10)">
+    <rect width="74" height="96" rx="12" fill="#ffffff" stroke="#1a549f" stroke-width="3" />
+    <path d="M37 22L42.2 32.6L54 34.3L45.5 42.6L47.5 54.3L37 48.8L26.5 54.3L28.5 42.6L20 34.3L31.8 32.6L37 22Z" fill="url(#goldGrad)" />
+    <rect x="18" y="66" width="38" height="7" rx="3.5" fill="#1a549f" opacity="0.25" />
+    <rect x="24" y="79" width="26" height="6" rx="3" fill="#1a549f" opacity="0.18" />
+  </g>
+
+  <g transform="translate(452 152) rotate(10)">
+    <rect width="74" height="96" rx="12" fill="#ffffff" stroke="#1a549f" stroke-width="3" />
+    <path d="M37 22L42.2 32.6L54 34.3L45.5 42.6L47.5 54.3L37 48.8L26.5 54.3L28.5 42.6L20 34.3L31.8 32.6L37 22Z" fill="url(#goldGrad)" />
+    <rect x="18" y="66" width="38" height="7" rx="3.5" fill="#1a549f" opacity="0.25" />
+    <rect x="24" y="79" width="26" height="6" rx="3" fill="#1a549f" opacity="0.18" />
+  </g>
+
+  <!-- Retro Stand-Up Microphone -->
+  <rect x="314" y="190" width="12" height="140" rx="6" fill="#081d3d" />
+  <rect x="292" y="322" width="56" height="10" rx="5" fill="url(#goldGrad)" />
+  <path d="M276 155C276 184 295 204 320 204C345 204 364 184 364 155" stroke="#1a549f" stroke-width="8" stroke-linecap="round" />
+  <rect x="288" y="80" width="64" height="102" rx="32" fill="#081d3d" stroke="url(#goldGrad)" stroke-width="5" />
+  <line x1="296" y1="112" x2="344" y2="112" stroke="#ffc001" stroke-width="4" stroke-linecap="round" />
+  <line x1="294" y1="128" x2="346" y2="128" stroke="#ffc001" stroke-width="4" stroke-linecap="round" />
+  <line x1="296" y1="144" x2="344" y2="144" stroke="#ffc001" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Decorative Accent Stars -->
+  <path d="M226 112L230 120L238 124L230 128L226 136L222 128L214 124L222 120L226 112Z" fill="#ffc001" />
+  <path d="M416 96L419 102L425 105L419 108L416 114L413 108L407 105L413 102L416 96Z" fill="#d97706" />
+</svg>
